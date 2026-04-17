@@ -29,7 +29,6 @@ app.use((req, res, next) => {
   );
   next();
 });
-
 app.get('/cedears', (req, res) => {
   res.sendFile(path.join(PUBLIC_DIR, 'cedears', 'index.html'));
 });
